@@ -141,16 +141,32 @@
   ICONS.civilica = "M4 3h11l5 5v13H4V3zm10 1.5V9h4.5L14 4.5zM7 12v2h10v-2H7zm0 4v2h7v-2H7z";
   ICONS.glama = "M12 2 3 7v10l9 5 9-5V7l-9-5zm0 2.3L18.9 8 12 11.7 5.1 8 12 4.3zM5 9.7l6 3.3v6.6l-6-3.3V9.7zm8 9.9V13l6-3.3v6.6l-6 3.3z";
   ICONS.zenodo = "M4 4h16v3.2L8.6 17H20v3H4v-3.2L15.4 7H4V4z";
+  ICONS.website = "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 1.8c2.2 2.6 2.2 11.8 0 14.4C9.8 16.6 9.8 7.4 12 4.8zM4.2 11h15.6M4.2 13h15.6";
+  ICONS.gitlab = "M12 21.2 8.7 12.3 4.1 12.3 12 21.2 19.9 12.3 15.3 12.3 12 21.2zM8.7 12.3 12 2.8l3.3 9.5H8.7zM4.1 12.3 2 8.2 8.7 12.3 4.1 12.3zM19.9 12.3 22 8.2 15.3 12.3 19.9 12.3zM2 8.2 8.7 12.3 7.2 4.6 2 8.2zM22 8.2 16.8 4.6 15.3 12.3 22 8.2z";
+  ICONS.youtube = "M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12z";
+  ICONS.telegram = "M11.9 2C6.5 2 2.1 6.4 2.1 11.8c0 1.9.5 3.7 1.5 5.3L2 22l5.1-1.6c1.5.8 3.2 1.3 4.9 1.3 5.4 0 9.8-4.4 9.8-9.8S17.3 2 11.9 2zm5.7 7.1-1.9 9c-.1.6-.5.8-1 .5l-2.8-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-2.9 5.3-4.8c.2-.2 0-.3-.3-.1l-6.6 4.1-2.8-.9c-.6-.2-.6-.6.1-.9l11-4.2c.5-.2 1 .1.8.7z";
+  ICONS.bot = "M12 2a2 2 0 0 1 2 2v.3A8 8 0 0 1 20 12v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6a8 8 0 0 1 6-7.7V4a2 2 0 0 1 2-2zM8.5 12a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm7 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z";
+  ICONS.chat = "M12 3C6.5 3 2 6.9 2 11.7c0 2.6 1.3 4.9 3.4 6.5L4 21l4.2-1.5c1.2.4 2.5.6 3.8.6 5.5 0 10-3.9 10-8.4S17.5 3 12 3z";
+  ICONS.whatsapp = "M12 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.3-1.4A9.9 9.9 0 1 0 12 2zm0 1.8a8.1 8.1 0 0 1 6.8 12.5l-.3.4.2 1.2.5 2.6-2.7-.7-1.1.3A8.1 8.1 0 0 1 12 3.8zm4.6 11.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.1.2-.3.2-.5.1-1.4-.6-2.6-1.4-3.5-2.8-.1-.2 0-.4.1-.5l.4-.5c.1-.1.2-.3.3-.4.1-.1.1-.3 0-.4-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.9 3.4 2.3 1 2.3.7 2.7.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z";
+  ICONS.virgool = "M6 4h12a2 2 0 0 1 2 2v14l-8-3.2L4 20V6a2 2 0 0 1 2-2zm2 4v2h8V8H8zm0 4v2h6v-2H8z";
 
   var LINKS = [
-    { icon: "linkedin", en: "LinkedIn", fa: "لینکدین", handle: "in/sadrmanesh", url: "https://www.linkedin.com/in/sadrmanesh" },
+    { icon: "website", en: "Website", fa: "وب‌سایت", handle: "mohammadnasser.com", url: "https://mohammadnasser.com" },
     { icon: "github", en: "GitHub", fa: "گیت هاب", handle: "@sadrmanesh", url: "https://github.com/sadrmanesh" },
+    { icon: "gitlab", en: "GitLab", fa: "گیت‌لب", handle: "@sadrmanesh", url: "https://gitlab.com/sadrmanesh" },
+    { icon: "linkedin", en: "LinkedIn", fa: "لینکدین", handle: "in/sadrmanesh", url: "https://www.linkedin.com/in/sadrmanesh" },
     { icon: "x", en: "X", fa: "ایکس", handle: "@nasersadrmanesh", url: "https://x.com/nasersadrmanesh" },
     { icon: "instagram", en: "Instagram", fa: "اینستاگرام", handle: "@naser.sadrmanesh", url: "https://www.instagram.com/naser.sadrmanesh/" },
     { icon: "threads", en: "Threads", fa: "تردز", handle: "@naser.sadrmanesh", url: "https://www.threads.com/@naser.sadrmanesh" },
-    { icon: "devdotto", en: "Dev.to", fa: "Dev.to", handle: "dev.to/sadrmanesh", url: "https://dev.to/sadrmanesh" },
-    { icon: "huggingface", en: "Hugging Face", fa: "هاگینگ فیس", handle: "huggingface.co/sadrmanesh", url: "https://huggingface.co/sadrmanesh" },
+    { icon: "youtube", en: "YouTube", fa: "یوتیوب", handle: "@sadrmanesh", url: "https://www.youtube.com/@sadrmanesh" },
+    { icon: "telegram", en: "Telegram channel", fa: "کانال تلگرام", handle: "@nasersadrmanesh", url: "https://t.me/nasersadrmanesh" },
+    { icon: "bot", en: "Telegram bot", fa: "ربات تلگرام", handle: "@sadrmaneshbot", url: "https://t.me/sadrmaneshbot" },
+    { icon: "chat", en: "Telegram", fa: "تلگرام", handle: "@sadrmanesh", url: "https://t.me/sadrmanesh" },
+    { icon: "whatsapp", en: "WhatsApp", fa: "واتساپ", handle: "wa.me/sadrmanesh", url: "https://wa.me/sadrmanesh" },
     { icon: "mastodon", en: "Mastodon", fa: "ماستودون", handle: "@sadrmanesh@mastodon.social", url: "https://mastodon.social/@sadrmanesh" },
+    { icon: "devdotto", en: "Dev.to", fa: "Dev.to", handle: "dev.to/sadrmanesh", url: "https://dev.to/sadrmanesh" },
+    { icon: "virgool", en: "Virgool", fa: "ویرگول", handle: "@sadrmanesh", url: "https://virgool.io/@sadrmanesh" },
+    { icon: "huggingface", en: "Hugging Face", fa: "هاگینگ فیس", handle: "huggingface.co/sadrmanesh", url: "https://huggingface.co/sadrmanesh" },
     { icon: "orcid", en: "ORCID", fa: "ارکید", handle: "0009-0005-3708-4142", url: "https://orcid.org/0009-0005-3708-4142" },
     { icon: "googlescholar", en: "Google Scholar", fa: "گوگل اسکالر", handle: "scholar.google.com", url: "https://scholar.google.com/citations?user=0d5m-OoAAAAJ" },
     { icon: "researchgate", en: "ResearchGate", fa: "ریسرچ‌گیت", handle: "Mohammad-Naser-Sadrmanesh", url: "https://www.researchgate.net/profile/Mohammad-Naser-Sadrmanesh" },
