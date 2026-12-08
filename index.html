@@ -1,293 +1,237 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="dark">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Naser Sadrmanesh (ناصر صدرمنش) · AI Product Engineer</title>
-  <meta name="description" content="Naser Sadrmanesh (Mohammad Naser Sadrmanesh, ناصر صدرمنش، محمدناصر صدرمنش): AI Product Engineer · Founder · Open-Source Builder. Turning AI into products people actually use." />
-  <meta name="author" content="Naser Sadrmanesh" />
-  <meta name="keywords" content="Naser Sadrmanesh, Mohammad Naser Sadrmanesh, ناصر صدرمنش, محمد ناصر صدرمنش, محمدناصر صدرمنش, M. N. Sadrmanesh, sadrmanesh, AI Product Engineer, مهندس محصول هوش مصنوعی" />
-  <meta name="theme-color" content="#0b0d12" />
-  <link rel="canonical" href="https://sadrmanesh.github.io/" />
+  <title>Mohammad Naser Sadrmanesh (محمدناصر صدرمنش) · AI Engineer &amp; Blockchain Specialist</title>
+  <meta name="description" content="Mohammad Naser Sadrmanesh (محمدناصر صدرمنش): AI engineer and blockchain specialist, building AI agents, MCP servers, RAG and search systems, and blockchain-based products. Main site: mohammadnasser.com." />
+  <meta name="author" content="Mohammad Naser Sadrmanesh" />
+  <meta name="theme-color" content="#0a0c10" />
+  <link rel="canonical" href="https://mohammadnasser.com/en" />
+  <link rel="alternate" hreflang="en" href="https://mohammadnasser.com/en" />
+  <link rel="alternate" hreflang="fa" href="https://mohammadnasser.com/fa" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="sitemap" type="application/xml" href="https://sadrmanesh.github.io/sitemap.xml" />
-
   <meta property="og:type" content="profile" />
-  <meta property="og:site_name" content="Naser Sadrmanesh" />
-  <meta property="og:title" content="Naser Sadrmanesh · AI Product Engineer" />
-  <meta property="og:description" content="Naser Sadrmanesh (Mohammad Naser Sadrmanesh): AI Product Engineer · Founder · Open-Source Builder. Turning AI into products people actually use." />
-  <meta property="og:url" content="https://sadrmanesh.github.io/" />
-  <meta property="og:image" content="https://sadrmanesh.github.io/assets/og-image.png" />
+  <meta property="og:site_name" content="Mohammad Naser Sadrmanesh" />
+  <meta property="og:title" content="Mohammad Naser Sadrmanesh · AI Engineer &amp; Blockchain Specialist" />
+  <meta property="og:description" content="Mohammad Naser Sadrmanesh (محمدناصر صدرمنش): AI engineer and blockchain specialist, building AI agents, MCP servers, RAG and search systems, and blockchain-based products. Main site: mohammadnasser.com." />
+  <meta property="og:url" content="https://mohammadnasser.com/en" />
+  <meta property="og:image" content="https://sadrmanesh.github.io/assets/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="fa_IR" />
-  <meta property="profile:first_name" content="Naser" />
-  <meta property="profile:last_name" content="Sadrmanesh" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@nasersadrmanesh" />
   <meta name="twitter:creator" content="@nasersadrmanesh" />
-  <meta name="twitter:title" content="Naser Sadrmanesh · AI Product Engineer" />
-  <meta name="twitter:description" content="Turning AI into products people actually use." />
-  <meta name="twitter:image" content="https://sadrmanesh.github.io/assets/og-image.png" />
-
+  <meta name="twitter:title" content="Mohammad Naser Sadrmanesh · AI Engineer &amp; Blockchain Specialist" />
+  <meta name="twitter:description" content="Mohammad Naser Sadrmanesh (محمدناصر صدرمنش): AI engineer and blockchain specialist, building AI agents, MCP servers, RAG and search systems, and blockchain-based products. Main site: mohammadnasser.com." />
+  <meta name="twitter:image" content="https://sadrmanesh.github.io/assets/og.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-
-  <script>
-    (function () {
-      try {
-        var p = new URLSearchParams(location.search);
-        var t = p.get("theme") || localStorage.getItem("theme") || "dark";
-        var l = p.get("lang") || localStorage.getItem("lang") || "en";
-        document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
-        if (l === "fa") { document.documentElement.lang = "fa"; document.documentElement.dir = "rtl"; }
-      } catch (e) {}
-    })();
-  </script>
-
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Naser Sadrmanesh",
-    "alternateName": [
-      "Mohammad Naser Sadrmanesh",
-      "M. N. Sadrmanesh",
-      "ناصر صدرمنش",
-      "محمدناصر صدرمنش",
-      "محمد ناصر صدرمنش"
-    ],
-    "givenName": "Naser",
-    "familyName": "Sadrmanesh",
-    "keywords": "Naser Sadrmanesh, Mohammad Naser Sadrmanesh, ناصر صدرمنش, محمد ناصر صدرمنش, AI Product Engineer",
-    "jobTitle": "AI Product Engineer",
-    "url": "https://sadrmanesh.github.io/",
-    "sameAs": [
-      "https://mohammadnasser.com",
-      "https://github.com/sadrmanesh",
-      "https://gitlab.com/sadrmanesh",
-      "https://www.linkedin.com/in/sadrmanesh",
-      "https://x.com/nasersadrmanesh",
-      "https://www.instagram.com/naser.sadrmanesh/",
-      "https://www.threads.com/@naser.sadrmanesh",
-      "https://www.youtube.com/@sadrmanesh",
-      "https://t.me/nasersadrmanesh",
-      "https://t.me/sadrmaneshbot",
-      "https://t.me/sadrmanesh",
-      "https://wa.me/sadrmanesh",
-      "https://mastodon.social/@sadrmanesh",
-      "https://dev.to/sadrmanesh",
-      "https://virgool.io/@sadrmanesh",
-      "https://huggingface.co/sadrmanesh",
-      "https://orcid.org/0009-0005-3708-4142",
-      "https://scholar.google.com/citations?user=0d5m-OoAAAAJ",
-      "https://www.researchgate.net/profile/Mohammad-Naser-Sadrmanesh",
-      "https://bshams.academia.edu/sadrmanesh",
-      "https://civilica.com/p/114389/",
-      "https://glama.ai/mcp/servers/sadrmanesh/woocommerce-mcp",
-      "https://zenodo.org/records/23897615"
-    ],
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Iran University of Science and Technology",
-      "url": "https://www.iust.ac.ir/"
-    },
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "name": "MSc in Information Technology Management",
-      "credentialCategory": "degree",
-      "recognizedBy": {
-        "@type": "CollegeOrUniversity",
-        "name": "Iran University of Science and Technology",
-        "url": "https://www.iust.ac.ir/"
-      }
-    },
-    "worksFor": {
-      "@type": "Organization",
-      "name": "همه‌جو (Hamejoo)",
-      "url": "https://hamejoo.ir"
-    },
-    "identifier": {
-      "@type": "PropertyValue",
-      "propertyID": "ORCID",
-      "value": "0009-0005-3708-4142",
-      "url": "https://orcid.org/0009-0005-3708-4142"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohammad Naser Sadrmanesh",
+  "alternateName": [
+    "Naser Sadrmanesh",
+    "M. N. Sadrmanesh",
+    "محمدناصر صدرمنش",
+    "محمد ناصر صدرمنش",
+    "ناصر صدرمنش"
+  ],
+  "givenName": "Mohammad Naser",
+  "familyName": "Sadrmanesh",
+  "jobTitle": "AI Engineer & Blockchain Specialist",
+  "description": "Long-term builder of AI and blockchain products: AI agents, MCP servers, RAG and search systems, and blockchain-based economic systems.",
+  "url": "https://mohammadnasser.com",
+  "image": "https://mohammadnasser.com/og.png",
+  "sameAs": [
+    "https://sadrmanesh.github.io/",
+    "https://github.com/sadrmanesh",
+    "https://gitlab.com/sadrmanesh",
+    "https://www.linkedin.com/in/sadrmanesh",
+    "https://x.com/nasersadrmanesh",
+    "https://www.instagram.com/naser.sadrmanesh",
+    "https://www.threads.com/@naser.sadrmanesh",
+    "https://www.youtube.com/@sadrmanesh",
+    "https://t.me/nasersadrmanesh",
+    "https://t.me/sadrmaneshbot",
+    "https://t.me/sadrmanesh",
+    "https://wa.me/sadrmanesh",
+    "https://mastodon.social/@sadrmanesh",
+    "https://dev.to/sadrmanesh",
+    "https://virgool.io/@sadrmanesh",
+    "https://huggingface.co/sadrmanesh",
+    "https://orcid.org/0009-0005-3708-4142",
+    "https://scholar.google.com/citations?user=0d5m-OoAAAAJ",
+    "https://www.researchgate.net/profile/Mohammad-Naser-Sadrmanesh",
+    "https://bshams.academia.edu/sadrmanesh",
+    "https://civilica.com/p/114389/",
+    "https://glama.ai/mcp/servers/sadrmanesh/woocommerce-mcp",
+    "https://zenodo.org/records/23897615"
+  ],
+  "knowsAbout": [
+    "AI agents",
+    "Model Context Protocol",
+    "Retrieval-augmented generation",
+    "Information retrieval",
+    "Blockchain",
+    "Smart contracts",
+    "Tokenomics"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Iran University of Science and Technology",
+    "url": "https://www.iust.ac.ir/"
+  },
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0009-0005-3708-4142",
+    "url": "https://orcid.org/0009-0005-3708-4142"
   }
+}
   </script>
 </head>
 <body>
-  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-
-  <header class="nav" id="top">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Naser Sadrmanesh, home">
-        <img src="favicon.svg" alt="" width="32" height="32" />
-        <span data-i18n="name">Naser Sadrmanesh</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#about" data-i18n="nav.about">About</a>
-        <a href="#focus" data-i18n="nav.focus">Focus</a>
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#stack" data-i18n="nav.stack">Stack</a>
-        <a href="#writing" data-i18n="nav.writing">Writing</a>
-        <a href="#connect" data-i18n="nav.connect">Connect</a>
-      </nav>
-      <div class="nav-actions">
-        <button class="icon-btn lang-btn" id="langToggle" type="button" aria-label="Switch language">
-          <span data-i18n="langSwitch">فا</span>
-        </button>
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme">
-          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-        </button>
-      </div>
-    </div>
+  <header class="top">
+    <a class="brand" href="https://mohammadnasser.com/en"><img src="favicon.svg" alt="" width="28" height="28" /> Mohammad Naser Sadrmanesh</a>
+    <nav class="switch" aria-label="Language">
+      <a href="#en" data-lang="en" hreflang="en">English</a>
+      <a href="#fa" data-lang="fa" hreflang="fa" lang="fa">فارسی</a>
+    </nav>
   </header>
-
   <main id="main">
-    <section class="hero">
-      <div class="glow" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="eyebrow">Building in public</span></p>
-        <h1 class="hero-name" data-i18n="name">Naser Sadrmanesh</h1>
-        <p class="hero-alt"><span lang="fa" dir="rtl">ناصر صدرمنش · محمدناصر صدرمنش</span></p>
-        <p class="hero-role" data-i18n="role">AI Product Engineer · Founder · Open-Source Builder</p>
-        <p class="hero-tagline" data-i18n="tagline">Turning AI into products people actually use.</p>
-        <div class="cta">
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/sadrmanesh" target="_blank" rel="noopener me">
-            <span data-i18n="cta.linkedin">Connect on LinkedIn</span>
-            <svg class="arrow" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <a class="btn btn-ghost" href="https://github.com/sadrmanesh" target="_blank" rel="noopener me">
-            <span data-i18n="cta.github">GitHub</span>
-          </a>
-          <a class="btn btn-ghost" href="#projects" data-i18n="cta.projects">Open source</a>
-          <a class="btn btn-ghost" href="#connect" data-i18n="cta.all">All channels</a>
-        </div>
-      </div>
-    </section>
+    <section class="intro" id="en" lang="en" dir="ltr">
+      <p class="kicker">AI Engineer &amp; Blockchain Specialist</p>
+      <h1>Mohammad Naser Sadrmanesh</h1>
+      <p class="lead">I have spent years building products and tools: AI agents, MCP servers, RAG and search systems, and blockchain and data-driven economic systems. Today's projects are only examples along a long-term path.</p>
+      <p class="cta"><a class="btn primary" href="https://mohammadnasser.com/en">Visit mohammadnasser.com</a> <a class="btn" href="https://mohammadnasser.com/fa">Persian site</a></p>
 
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container grid-2">
-        <div>
-          <p class="kicker">01</p>
-          <h2 id="about-title" data-i18n="about.title">About</h2>
-        </div>
-        <div class="prose">
-          <p class="lead" data-i18n="about.p1">I'm Naser Sadrmanesh (Mohammad Naser Sadrmanesh), an AI product engineer and founder who takes AI from idea to production. I work where models meet real users: shaping the product, designing the system, and shipping software that people rely on every day.</p>
-          <blockquote data-i18n="about.p2">AI should be judged by the problems it solves, not by the demo it makes.</blockquote>
-        </div>
-      </div>
-    </section>
+      <h2>Daily research</h2>
+      <p>One research-grade essay a day on AI and blockchain, for a year, in English and Persian.</p>
+      <ul class="links">
+        <li><a href="https://mohammadnasser.com/en/daily">Read on mohammadnasser.com</a></li>
+        <li><a href="/daily/">Mirror on this page</a></li>
+      </ul>
 
-    <section class="section" id="focus" aria-labelledby="focus-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">02</p>
-          <h2 id="focus-title" data-i18n="focus.title">What I focus on</h2>
-        </div>
-        <div class="cards">
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3zM18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9L18 15z"/></svg></div>
-            <h3 data-i18n="focus.c1.t">AI &amp; LLM products</h3>
-            <p data-i18n="focus.c1.d">Turning large language models into reliable, shipped products with clear user value.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></div>
-            <h3 data-i18n="focus.c2.t">Agentic workflows &amp; developer tooling</h3>
-            <p data-i18n="focus.c2.d">Agents, skills, rules and context systems that make engineers and teams faster.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-4 3 3 5-6M15 8h3v3"/></svg></div>
-            <h3 data-i18n="focus.c3.t">Strategy to production</h3>
-            <p data-i18n="focus.c3.d">From product discovery and roadmap to architecture, launch and iteration.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 9.5a2 2 0 0 1-2 1.5h-9a2 2 0 0 1-2-1.5L4 7zM9 7V5a3 3 0 0 1 6 0v2"/></svg></div>
-            <h3 data-i18n="focus.c4.t">E-commerce &amp; marketplaces</h3>
-            <p data-i18n="focus.c4.d">Search, discovery and recommendation for buyers and sellers.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></div>
-            <h3 data-i18n="focus.c5.t">Tech leadership &amp; digital transformation</h3>
-            <p data-i18n="focus.c5.d">Helping teams and businesses adopt AI in ways that last.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-2.8 17.5c.5.1.6-.2.6-.4v-1.6c-2.5.5-3-1.1-3-1.1-.4-1-1-1.3-1-1.3-.8-.6.1-.6.1-.6.9.1 1.4 1 1.4 1 .8 1.4 2.1 1 2.6.8.1-.6.3-1 .6-1.2-2-.2-4.1-1-4.1-4.4 0-1 .4-1.8.9-2.4-.1-.2-.4-1.1.1-2.4 0 0 .8-.2 2.5.9a8.6 8.6 0 0 1 4.6 0c1.7-1.1 2.5-.9 2.5-.9.5 1.3.2 2.2.1 2.4.6.6.9 1.4.9 2.4 0 3.4-2.1 4.2-4.1 4.4.3.3.6.8.6 1.6v2.4c0 .2.2.5.6.4A9 9 0 0 0 12 3z"/></svg></div>
-            <h3 data-i18n="focus.c6.t">Open source</h3>
-            <p data-i18n="focus.c6.d">Building in public and sharing the tools behind the products.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+      <h2>Learn, simply explained</h2>
+      <ul class="links">
+        <li><a href="https://mohammadnasser.com/en/learn">AI, simply explained</a></li>
+        <li><a href="https://mohammadnasser.com/en/learn/blockchain">Blockchain, simply explained</a></li>
+      </ul>
 
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">03</p>
-          <h2 id="projects-title" data-i18n="projects.title">Open source</h2>
-          <p class="section-sub" data-i18n="projects.sub">Production-grade building blocks for AI-powered commerce, built in the open.</p>
-        </div>
-        <div class="projects" id="projectList"></div>
-        <div class="section-head section-head-follow">
-          <h3 id="apps-title" data-i18n="projects.apps.title">Android apps</h3>
-          <p class="section-sub" data-i18n="projects.apps.sub">Published apps on Cafe Bazaar, including HameJoo and the Alwer marketplace family.</p>
-        </div>
-        <div class="projects" id="appList"></div>
-        <div class="section-head section-head-follow">
-          <h3 id="extensions-title" data-i18n="projects.ext.title">Browser extensions</h3>
-          <p class="section-sub" data-i18n="projects.ext.sub">Published Chrome extensions for translation, DNS, and classifieds search.</p>
-        </div>
-        <div class="projects" id="extensionList"></div>
-      </div>
-    </section>
+      <h2>Open-source projects</h2>
+      <ul class="grid">
+          <li class="card"><a href="/woocommerce-mcp/"><b dir="ltr">woocommerce-mcp</b><span>MCP server for WooCommerce: AI agents manage multiple stores with safe, previewed writes, refunds, pricing and analytics.</span></a></li>
+          <li class="card"><a href="/commerce-agent-skills/"><b dir="ltr">commerce-agent-skills</b><span>Skills and rules for coding agents that build commerce and marketplace products, with automated evals.</span></a></li>
+          <li class="card"><a href="/llm-search-eval/"><b dir="ltr">llm-search-eval</b><span>Search-quality evaluation with IR metrics and LLM judge panels, significance tests and a CI quality gate.</span></a></li>
+          <li class="card"><a href="/persian-rag/"><b dir="ltr">persian-rag</b><span>Python toolkit for Persian RAG: normalization, ingestion, hybrid retrieval and answers with source citations.</span></a></li>
+          <li class="card"><a href="/chrome-dns-manager/"><b dir="ltr">chrome-dns-manager</b><span>Chrome extension for fast switching between DNS providers, multilingual with RTL support.</span></a></li>
+          <li class="card"><a href="/ziman-ai/"><b dir="ltr">ziman-ai</b><span>A Chrome translator for Sorani and Kurmanji Kurdish and other languages, with an offline dictionary.</span></a></li>
+      </ul>
+      <p><a href="https://mohammadnasser.com/en/projects">All projects</a> · <a href="https://github.com/sadrmanesh" rel="me">GitHub</a></p>
 
-    <section class="section" id="stack" aria-labelledby="stack-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">04</p>
-          <h2 id="stack-title" data-i18n="stack.title">Tech stack</h2>
-          <p class="section-sub stack-hint"><span class="hint-dot" aria-hidden="true"></span><span data-i18n="stack.hint">Highlighted items link to the open-source project that uses them.</span></p>
-        </div>
-        <div class="stack" id="stackGroups"></div>
-      </div>
-    </section>
+      <h2>Writing and research</h2>
+      <ul class="links">
+        <li><a href="https://mohammadnasser.com/en/writings">Reports and articles</a></li>
+        <li><a href="https://orcid.org/0009-0005-3708-4142" rel="me">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=0d5m-OoAAAAJ" rel="me">Google Scholar</a></li>
+      </ul>
 
-    <section class="section" id="writing" aria-labelledby="writing-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">05</p>
-          <h2 id="writing-title" data-i18n="writing.title">Writing</h2>
-          <p class="section-sub" data-i18n="writing.sub">Notes on building AI products for commerce.</p>
-        </div>
-        <ul class="links" id="writingList"></ul>
-      </div>
+      <h2>Elsewhere</h2>
+      <ul class="pills">
+          <li><a href="https://github.com/sadrmanesh" rel="me noopener" target="_blank">GitHub</a></li>
+          <li><a href="https://gitlab.com/sadrmanesh" rel="me noopener" target="_blank">GitLab</a></li>
+          <li><a href="https://www.linkedin.com/in/sadrmanesh" rel="me noopener" target="_blank">LinkedIn</a></li>
+          <li><a href="https://x.com/nasersadrmanesh" rel="me noopener" target="_blank">X</a></li>
+          <li><a href="https://www.instagram.com/naser.sadrmanesh" rel="me noopener" target="_blank">Instagram</a></li>
+          <li><a href="https://www.threads.com/@naser.sadrmanesh" rel="me noopener" target="_blank">Threads</a></li>
+          <li><a href="https://www.youtube.com/@sadrmanesh" rel="me noopener" target="_blank">YouTube</a></li>
+          <li><a href="https://t.me/nasersadrmanesh" rel="me noopener" target="_blank">Telegram channel</a></li>
+          <li><a href="https://t.me/sadrmaneshbot" rel="me noopener" target="_blank">Telegram bot</a></li>
+          <li><a href="https://t.me/sadrmanesh" rel="me noopener" target="_blank">Telegram</a></li>
+          <li><a href="https://wa.me/sadrmanesh" rel="me noopener" target="_blank">WhatsApp</a></li>
+          <li><a href="https://mastodon.social/@sadrmanesh" rel="me noopener" target="_blank">Mastodon</a></li>
+          <li><a href="https://dev.to/sadrmanesh" rel="me noopener" target="_blank">Dev.to</a></li>
+          <li><a href="https://virgool.io/@sadrmanesh" rel="me noopener" target="_blank">Virgool</a></li>
+          <li><a href="https://huggingface.co/sadrmanesh" rel="me noopener" target="_blank">Hugging Face</a></li>
+          <li><a href="https://orcid.org/0009-0005-3708-4142" rel="me noopener" target="_blank">ORCID</a></li>
+          <li><a href="https://scholar.google.com/citations?user=0d5m-OoAAAAJ" rel="me noopener" target="_blank">Google Scholar</a></li>
+          <li><a href="https://www.researchgate.net/profile/Mohammad-Naser-Sadrmanesh" rel="me noopener" target="_blank">ResearchGate</a></li>
+          <li><a href="https://bshams.academia.edu/sadrmanesh" rel="me noopener" target="_blank">Academia.edu</a></li>
+          <li><a href="https://civilica.com/p/114389/" rel="me noopener" target="_blank">Civilica</a></li>
+      </ul>
     </section>
+    <section class="intro" id="fa" lang="fa" dir="rtl">
+      <p class="kicker">مهندس هوش مصنوعی و متخصص بلاکچین</p>
+      <h1>محمدناصر صدرمنش</h1>
+      <p class="lead">سال هاست محصول و ابزار می سازم: عامل های هوشمند، سرورهای MCP، سامانه های RAG و جستجو، و سیستم های اقتصادی مبتنی بر بلاکچین و داده. پروژه های امروز فقط نمونه ای از این مسیر بلندمدت هستند.</p>
+      <p class="cta"><a class="btn primary" href="https://mohammadnasser.com/fa">ورود به mohammadnasser.com</a> <a class="btn" href="https://mohammadnasser.com/en">نسخه انگلیسی</a></p>
 
-    <section class="section" id="connect" aria-labelledby="connect-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">06</p>
-          <h2 id="connect-title" data-i18n="connect.title">Connect</h2>
-          <p class="section-sub" data-i18n="connect.sub">Open to conversations about AI products, collaboration and open source.</p>
-        </div>
-        <ul class="links" id="links"></ul>
-        <p class="building"><span class="dot" aria-hidden="true"></span><span data-i18n="building">More projects on the way. Building in public.</span></p>
-      </div>
+      <h2>پژوهش روزانه</h2>
+      <p>هر روز یک بحث تخصصی درباره هوش مصنوعی و بلاکچین، به مدت یک سال، به فارسی و انگلیسی.</p>
+      <ul class="links">
+        <li><a href="https://mohammadnasser.com/fa/daily">خواندن در mohammadnasser.com</a></li>
+        <li><a href="/daily/">نسخه همین صفحه</a></li>
+      </ul>
+
+      <h2>یادگیری به زبان ساده</h2>
+      <ul class="links">
+        <li><a href="https://mohammadnasser.com/fa/learn">هوش مصنوعی به زبان ساده</a></li>
+        <li><a href="https://mohammadnasser.com/fa/learn/blockchain">بلاکچین به زبان ساده</a></li>
+      </ul>
+
+      <h2>پروژه های متن باز</h2>
+      <ul class="grid">
+          <li class="card"><a href="/woocommerce-mcp/"><b dir="ltr">woocommerce-mcp</b><span>سرور MCP برای ووکامرس: مدیریت چند فروشگاه توسط عامل های هوشمند با تغییرات امن و پیش نمایش، بازپرداخت، قیمت گذاری و تحلیل فروش.</span></a></li>
+          <li class="card"><a href="/commerce-agent-skills/"><b dir="ltr">commerce-agent-skills</b><span>مهارت ها و قواعد برای عامل های برنامه نویسی که محصولات تجارت الکترونیک و بازارگاه می سازند، همراه با ارزیابی خودکار.</span></a></li>
+          <li class="card"><a href="/llm-search-eval/"><b dir="ltr">llm-search-eval</b><span>ارزیابی کیفیت جستجو با معیارهای بازیابی اطلاعات و داوری مدل های زبانی، آزمون معناداری و دروازه کیفیت در CI.</span></a></li>
+          <li class="card"><a href="/persian-rag/"><b dir="ltr">persian-rag</b><span>جعبه ابزار پایتون برای RAG فارسی: نرمال سازی متن، دریافت اسناد، بازیابی ترکیبی و پاسخ با ارجاع به منبع.</span></a></li>
+          <li class="card"><a href="/chrome-dns-manager/"><b dir="ltr">chrome-dns-manager</b><span>افزونه کروم برای جابجایی سریع بین سرویس دهنده های DNS، چندزبانه و با پشتیبانی راست به چپ.</span></a></li>
+          <li class="card"><a href="/ziman-ai/"><b dir="ltr">ziman-ai</b><span>مترجم کروم برای کردی سورانی و کرمانجی و چند زبان دیگر، با فرهنگ لغت آفلاین.</span></a></li>
+      </ul>
+      <p><a href="https://mohammadnasser.com/fa/projects">همه پروژه ها</a> · <a href="https://github.com/sadrmanesh">گیت هاب</a></p>
+
+      <h2>نوشته ها و پژوهش ها</h2>
+      <ul class="links">
+        <li><a href="https://mohammadnasser.com/fa/writings">گزارش ها و مقاله ها</a></li>
+        <li><a href="https://orcid.org/0009-0005-3708-4142">ارکید</a></li>
+        <li><a href="https://scholar.google.com/citations?user=0d5m-OoAAAAJ">گوگل اسکالر</a></li>
+      </ul>
+
+      <h2>شبکه ها</h2>
+      <ul class="pills">
+          <li><a href="https://github.com/sadrmanesh" rel="me noopener" target="_blank">گیت هاب</a></li>
+          <li><a href="https://gitlab.com/sadrmanesh" rel="me noopener" target="_blank">گیت لب</a></li>
+          <li><a href="https://www.linkedin.com/in/sadrmanesh" rel="me noopener" target="_blank">لینکدین</a></li>
+          <li><a href="https://x.com/nasersadrmanesh" rel="me noopener" target="_blank">ایکس</a></li>
+          <li><a href="https://www.instagram.com/naser.sadrmanesh" rel="me noopener" target="_blank">اینستاگرام</a></li>
+          <li><a href="https://www.threads.com/@naser.sadrmanesh" rel="me noopener" target="_blank">تردز</a></li>
+          <li><a href="https://www.youtube.com/@sadrmanesh" rel="me noopener" target="_blank">یوتیوب</a></li>
+          <li><a href="https://t.me/nasersadrmanesh" rel="me noopener" target="_blank">کانال تلگرام</a></li>
+          <li><a href="https://t.me/sadrmaneshbot" rel="me noopener" target="_blank">ربات تلگرام</a></li>
+          <li><a href="https://t.me/sadrmanesh" rel="me noopener" target="_blank">تلگرام</a></li>
+          <li><a href="https://wa.me/sadrmanesh" rel="me noopener" target="_blank">واتساپ</a></li>
+          <li><a href="https://mastodon.social/@sadrmanesh" rel="me noopener" target="_blank">ماستودون</a></li>
+          <li><a href="https://dev.to/sadrmanesh" rel="me noopener" target="_blank">Dev.to</a></li>
+          <li><a href="https://virgool.io/@sadrmanesh" rel="me noopener" target="_blank">ویرگول</a></li>
+          <li><a href="https://huggingface.co/sadrmanesh" rel="me noopener" target="_blank">هاگینگ فیس</a></li>
+          <li><a href="https://orcid.org/0009-0005-3708-4142" rel="me noopener" target="_blank">ارکید</a></li>
+          <li><a href="https://scholar.google.com/citations?user=0d5m-OoAAAAJ" rel="me noopener" target="_blank">گوگل اسکالر</a></li>
+          <li><a href="https://www.researchgate.net/profile/Mohammad-Naser-Sadrmanesh" rel="me noopener" target="_blank">ریسرچ گیت</a></li>
+          <li><a href="https://bshams.academia.edu/sadrmanesh" rel="me noopener" target="_blank">آکادمیا</a></li>
+          <li><a href="https://civilica.com/p/114389/" rel="me noopener" target="_blank">سیویلیکا</a></li>
+      </ul>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> <span data-i18n="name">Naser Sadrmanesh</span></p>
-      <p class="footer-fa" lang="fa" dir="rtl">ناصر صدرمنش · مهندس محصول هوش مصنوعی و کارآفرین</p>
-    </div>
+  <footer class="foot">
+    <p>&copy; <span id="year">2026</span> Mohammad Naser Sadrmanesh · <a href="https://mohammadnasser.com">mohammadnasser.com</a></p>
   </footer>
-
-  <script src="main.js"></script>
+  <script src="main.js" defer></script>
 </body>
 </html>
